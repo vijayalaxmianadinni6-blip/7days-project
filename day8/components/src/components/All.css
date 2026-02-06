@@ -1,0 +1,103 @@
+.box{
+    border: 2px,solid;
+    display: flex;
+height: 100vh;
+    width: 120vh;
+
+
+    
+
+    
+}
+
+.main{
+    border: 2px,solid;
+    display: flex;
+     border-color: black;
+    height: 100vh;
+    width: 120vh;
+
+
+    
+}
+
+Laginpage.css        * {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  background: #2e2e2e;
+}
+
+/* LEFT */
+.left {
+  width: 50%;
+  padding: 80px;
+  color: white;
+}
+
+.left h2 {
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.left input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.link {
+  cursor: pointer;
+}
+
+.sign {
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.google {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.bottom {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+/* RIGHT */
+.right {
+  width: 50%;
+}
+
+.right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

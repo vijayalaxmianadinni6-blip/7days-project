@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>promise</title>
+</head>
+<body>
+    
+
+    <script>
+         let proms = new Promise((reslove,reject)=>{
+
+            let number = 4;
+            if (number%2===0){
+                reslove("srushti is my best friend")
+            }else{
+                reject("srushti is my friend")
+            }
+            
+         });
+    
+             proms
+            .then((x)=>{
+             console.log(x);
+            })
+             .catch((y)=>{
+                console.log(y);
+             })
+
+    </script>
+</body>
+</html>

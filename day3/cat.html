@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cat project</title>
+
+
+    <style>
+        .main-parent {
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+             border-radius: 5px;
+            background: #000;
+            align-items: center;
+        }
+
+        .image{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+       
+        }
+
+        
+
+        
+
+        
+    </style>
+
+</head>
+<body>
+
+    <div class="main-parent">
+    
+        <div class="image">
+        <img  height="200px" width="200px"  id="bulbid" src="https://media.istockphoto.com/id/1063200778/photo/cozy-warm-yellow-light-edison-light-bulb-hanging-closeup.jpg?s=170667a&w=0&k=20&c=_s5RNzN2Fj3i0aigztjtAzMGsSHez4qm4q2dpNNDl9c=" alt="bulb image">
+        <img height="200px" width="200px"  id="catid" src="https://th.bing.com/th/id/OIP.aSMukwrEsjGt9XxJFvxdxQHaEo?w=282&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="cat image">
+        </div>
+
+        <div>
+        <button  onclick="bulbon()" style="background-color: rgb(30, 233, 47); color: azure; padding: 10px; border-radius: 20px;">
+            bulb on</button>
+        <button  onclick="bulbof()" style="background-color: rgb(245, 14, 14); color: azure; padding: 10px; border-radius: 20px;">
+            buib off</button>
+        </div>
+    </div>
+
+    <script>
+        let bulbimage=document.getElementById("bulbid");
+           console.log(bulbimage);
+
+        let catimage=document.getElementById("catid");
+            console.log(catimage);
+
+            function bulbon(){
+                bulbid.src="https://media.istockphoto.com/id/1063200778/photo/cozy-warm-yellow-light-edison-light-bulb-hanging-closeup.jpg?s=170667a&w=0&k=20&c=_s5RNzN2Fj3i0aigztjtAzMGsSHez4qm4q2dpNNDl9c=";
+                catid.src="https://th.bing.com/th/id/OIP.aSMukwrEsjGt9XxJFvxdxQHaEo?w=282&h=180&c=7&r=0&o=7&pid=1.7&rm=3";
+            } 
+
+            function bulbof(){
+                bulbid.src="https://images.pexels.com/photos/12709063/pexels-photo-12709063.png?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2";
+                catid.src="https://p0.pikist.com/photos/139/629/animals-light-cat-dogs-lighting-nature-mood-blue-fauna.jpg";
+            }
+        
+    </script>
+</body>
+</html>  

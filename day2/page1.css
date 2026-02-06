@@ -1,0 +1,41 @@
+
+.image {
+    
+    width: 33vh;
+    border-radius: 20px;
+    border-color: rgb(223, 56, 56);
+    padding-top: 10px;
+   
+}
+
+.main-box {
+   
+    gap: 30px;
+    display: flex;
+
+    flex-direction: column;
+}
+
+.box1 {
+    border: 5px solid cadetblue;
+    height: 250px;
+    width: 300px;
+     padding-left: 20px;
+     background-color: bisque;
+}
+
+.content {
+    justify-content: space-between;
+    font-size: medium;
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+
+
+}
+
+.sub-main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}

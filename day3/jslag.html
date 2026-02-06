@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<div id="main-parent">
+       <h1 style="background-color: rgb(132, 200, 240);">hello word</h1>
+</div>
+
+
+
+    <script>
+        let maindiv=document.getElementById("main-parent");
+        console.log(maindiv);
+
+
+        let h1tag=document.createElement("h1");
+        h1tag.textContent="hi all of you";
+        maindiv.appendChild(h1tag);
+
+        let h1tag1=document.createElement("h1");
+        h1tag.textContent="hi all of you";
+        maindiv.appendChild(h1tag);
+
+        let buttontag=document.createElement("button");   
+        buttontag.textContent="submit";
+        maindiv.appendChild(buttontag);
+
+
+        let paratag=document.createElement("p");
+        paratag.textContent="hello how are you";
+        paratag.style.backgroundColor="red"
+
+        paratag.classList.add("p-style")
+        maindiv.appendChild(paratag);
+
+
+    </script>
+    
+</body>
+</html>

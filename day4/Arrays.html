@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Array</title>
+    
+    <style>
+        .main-parent{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            height: 100vh;
+        }
+    </style>
+
+
+</head>
+<body>
+   
+
+<div class="main-parent">
+    <button onclick="changecolor()">change color</button>
+</div>
+
+
+
+
+
+    <script>
+    
+        let color=["red","blue","pink","yellow","green","black"]
+        let lenthOfArray=color.length;
+
+         
+           function changecolor(){
+            let number=Math.ceil(Math.random()*(lenthOfArray-1))
+                document.body.style.backgroundColor=color[number];
+        }
+    </script>
+</body>
+</html>  
